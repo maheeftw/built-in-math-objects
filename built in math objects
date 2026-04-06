@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Object in JS</title>
+
+    <style>
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <script>
+var value = Math.abs(-20);
+document.write(value);
+document.write("<br>");
+
+    var value = Math.acos(-1);
+    document.write(value);
+    document.write("<br>");
+
+    var value = Math.asin(1);
+        document.write(value);
+        document.write("<br>");
+
+        var value = Math.atan(.5);
+            document.write(value);
+            document.write("<br>");
+    </script>
+
+</body>
+
+</html>
